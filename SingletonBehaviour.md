@@ -1,6 +1,3 @@
-# SingletonBehaviour
-Utils/Singleton/SingletonBehaviour.cs
-
 ## Dependencies
 There are no dependencies.
 
@@ -27,6 +24,3 @@ It checks if an instance is initialized at `Awake()`.
 If there is an instance, it will destroy it and register itself.
 
 If you reference the `Instance` property when there is no instance of it in the scene, it causes an error and returns null.
-
-## See also
--
