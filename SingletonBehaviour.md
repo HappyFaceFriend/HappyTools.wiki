@@ -18,7 +18,8 @@ There are no dependencies.
 `SingletonBehaviour` adds singleton-like functionality to a `Monobehaviour`.
 
 `SingletonBehaviour` subclasses `Monobehaviour`.  
-When you derive a class from `SingletonBehviour`, you must pass the class as the template argument T.
+When you derive a class from `SingletonBehviour`, you must pass the class as the template argument T.  
+You must call `base.Awake()` if you choose to override it.
 
 It checks if an instance is initialized at `Awake()`.  
 If there is an instance, it will destroy it and register itself.
